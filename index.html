@@ -19,7 +19,7 @@
     }
     body {
       display: grid;
-      grid-template-rows: auto 1fr;
+      grid-template-rows: auto minmax(0, 1fr);
     }
     header {
       padding: 18px 24px 8px;
@@ -37,14 +37,18 @@
       font-size: 14px;
     }
     .stage {
+      min-height: 0;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 8px 16px 20px;
+      padding: 8px 16px 16px;
     }
     iframe {
-      width: min(1440px, 100%);
-      height: min(900px, calc(100vh - 96px));
+      display: block;
+      width: 100%;
+      height: 100%;
+      max-width: 1440px;
+      max-height: 900px;
       border: 0;
       border-radius: 16px;
       background: #9ec8ea;
